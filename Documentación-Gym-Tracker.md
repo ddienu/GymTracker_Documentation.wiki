@@ -9,7 +9,29 @@
 [Especificaciones técnicas web](https://docs.google.com/document/d/14HKlaYnvSZgAmqZiobIZgfSC1OB0N_gT/edit#heading=h.49gphgay3s73)<br>
 [Definiciones del proyecto móvil](https://docs.google.com/document/d/14f2yJ-PGHYGeFGTkvYMbgnxKdbCv2dKT/edit#heading=h.l203t33alu5p)<br>
 
-# Documentación técnica Web y Móvil
+# Historias de usuario
+
+[Historias de usuario Web](https://docs.google.com/spreadsheets/d/1smN9NlbjdwH6ppMrO7OkbPLLx5ISzPSq/edit?usp=drive_web&ouid=113959657945356281506&rtpof=true)<br>
+[Historias de usuario Móvil](https://docs.google.com/spreadsheets/d/1DXuC-Fs2QHnKRt9TVUxD8-qHG4F1PtiN/edit?usp=drive_web&ouid=113959657945356281506&rtpof=true)<br>
+[Historias de usuario API](https://docs.google.com/spreadsheets/d/1CARuyIL-tXoXTYL9lSLYEK7B4IN0dHBl/edit?rtpof=true&gid=191521797#gid=191521797)<br>
+
+# Diagramas
+[Diagrama de despliegue](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+[Diagrama relacional](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+[Diagrama general de casos de uso](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+
+# Calidad
+[Diagrama de despliegue](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+[Diagrama de despliegue](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+
+
+
+
+
+
+
+
+
 
 
 
