@@ -21,8 +21,21 @@
 [Diagrama general de casos de uso](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
 
 # Calidad
-[Diagrama de despliegue](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
-[Diagrama de despliegue](https://drive.google.com/drive/folders/1fhcWPw1rs0Yuu3izCK_oAx1Aiyk5IQGu)<br>
+[Checklist de calidad](https://docs.google.com/spreadsheets/d/1LoSUWJqNrNSSuI5LEADhI-UEe-wYk9pc/edit?gid=1071190963#gid=1071190963)<br>
+[Diagramas API](https://drive.google.com/drive/folders/1HJJBVCKgno4zi-Cm6cDR1el-N5yuWGTs)<br>
+[Documentación API](https://drive.google.com/drive/folders/1Y9Vu17FcluYz51sim0IU64y7x3x-PuzL)<br>
+
+# Manuales
+[Manual de instalación máquina virtual](https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6/edit)<br>
+
+# Plan de implantación
+[Manual de instalación máquina virtual](https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6/edit)<br>
+[Manual de instalación máquina virtual](https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6/edit)<br>
+
+
+
+
+
 
 
 
