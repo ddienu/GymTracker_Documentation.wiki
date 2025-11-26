@@ -3,7 +3,7 @@
 ## PROCESO DE ELICITACIÓN
 [Proceso de Elicitacion](https://docs.google.com/document/d/1O2N_P8jeSq0X4qGyiIKF3g-14eoGckpw/edit?usp=drive_link&ouid=111005625660488891121&rtpof=true&sd=true)
 ## HISTORIAS DE USUARIO
-[Historias de Usuario Api](https://docs.google.com/spreadsheets/d/1vNBTrpZHDCET3VDK4DTKRoUGjxhso0gR/edit?usp=drive_link&ouid=111005625660488891121&rtpof=true&sd=true)
+
 
 [Historias de Usuario Web](https://docs.google.com/spreadsheets/d/1L82XBbeI_sheeVT1cE58zoTfAcH5bXoH/edit?usp=drive_link&ouid=111005625660488891121&rtpof=true&sd=true)
 ## DIAGRAMA DE CASOS DE USO
