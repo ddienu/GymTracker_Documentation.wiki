@@ -14,4 +14,4 @@
 [BPMN](https://docs.google.com/document/d/12KGmYXetVLwdq6Qv2mM6cZu1LIpn_dXI/edit?usp=drive_link&ouid=111005625660488891121&rtpof=true&sd=true)
 
 ## MOCKUP
-[MOKUP WEB](https://www.figma.com/design/2u45G7e3Ol9YfGHSTCZSLq/GymTracker-Project?node-id=0-1&p=f&t=aBABb071Fle9pP9j-0)
+[MOKUP Web](https://www.figma.com/design/2u45G7e3Ol9YfGHSTCZSLq/GymTracker-Project?node-id=0-1&p=f&t=aBABb071Fle9pP9j-0)
