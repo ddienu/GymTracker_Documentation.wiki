@@ -1,1 +1,0 @@
-Esta es la documentación del IV trimestre
