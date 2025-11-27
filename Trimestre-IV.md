@@ -47,3 +47,18 @@ Este prototipo permite:
 
 ---
 
+## 🔌 Documentación del API – Postman  
+**Colección de endpoints y guía de consumo del backend GymTracker API**
+
+🔗 [**Colección de Postman - API GymTracker**](https://documenter.getpostman.com/view/45142027/2sB3QGtBEJ)
+
+La documentación del API incluye:
+
+- 📡 Endpoints para usuarios, autenticación, productos, servicios y perfiles  
+- 🛠️ Métodos soportados (GET, POST, PUT, DELETE)  
+- 🔐 Ejemplos de autenticación y manejo de tokens  
+- 📦 Cuerpos de solicitudes y respuestas JSON reales  
+- 🧪 Pruebas automatizables desde Postman o Newman  
+
+Esta colección permite a desarrolladores y testers interactuar fácilmente con todos los servicios de la API.
+
