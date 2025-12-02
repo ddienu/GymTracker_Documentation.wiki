@@ -34,6 +34,9 @@ https://docs.google.com/document/d/1KRtaYfVorLl0dLlr2oB28-yF8Wu-KJmS
 📄 Plan de pruebas
 https://docs.google.com/document/d/19V1Hs4qBh7GkBPOBRZMcIBj6ukpLsgCS
 
+📄 Plan de pruebas automatizadas
+[Plan de pruebas automatizadas](https://docs.google.com/document/d/1fVdGbnLj7aP5NAwJh4PFJurLnd4F_UwBumixEz1VtpA/edit?tab=t.0#heading=h.t3rt5e92hq7j)
+
 📊 Plan de pruebas general GymTracker
 https://docs.google.com/spreadsheets/d/17wxPCevDCwO4W8G9dcd2yIpcSR3CI73j
 
