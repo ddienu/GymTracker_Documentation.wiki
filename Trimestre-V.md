@@ -1,1 +1,55 @@
-Welcome to the GymTracker_Documentation wiki!
+Durante el quinto trimestre se desarrollaron y consolidaron las actividades clave relacionadas con la implantación del sistema GymTracker, abarcando desde la planificación técnica hasta la ejecución práctica del despliegue.
+En esta etapa se trabajó en la preparación del entorno, la evaluación de riesgos, la migración de datos y software, así como en la elaboración de planes de pruebas, manuales, diagramas de arquitectura y estrategias de capacitación para garantizar una implementación exitosa y sostenible.
+
+1. Inventario y Condiciones Iniciales
+
+📄 Inventario de condiciones del software
+https://docs.google.com/document/d/18YuvtFIO0g9Czam7UJ63H-cZiscb6CSp
+
+2. Planificación y Cronogramas
+
+📄 Plan de implantación (cronograma)
+https://docs.google.com/document/d/1AC5ptBEmPYiPdNDHFqCNu9M8wHhRMMhd
+
+3. Gestión de Riesgos
+
+📄 Matriz de riesgos
+https://docs.google.com/document/d/1Evf0U2eEmvwObkwT4Fo-qf76v0E17hUb
+
+4. Control y Verificación de Implantación
+
+📄 Checklist de implantación
+https://docs.google.com/document/d/15vlSkLTYJypHrwpy3zfjwH_NTr0X303Y
+
+5. Migración de Datos y Software
+
+📄 Plan de migración de datos
+https://docs.google.com/document/d/1XwXvcW94A7qlfcwnocAokIuBVVgxI7Q5
+
+📄 Plan de migración de software
+https://docs.google.com/document/d/1KRtaYfVorLl0dLlr2oB28-yF8Wu-KJmS
+
+6. Pruebas y Validaciones
+
+📄 Plan de pruebas
+https://docs.google.com/document/d/19V1Hs4qBh7GkBPOBRZMcIBj6ukpLsgCS
+
+📊 Plan de pruebas general GymTracker
+https://docs.google.com/spreadsheets/d/17wxPCevDCwO4W8G9dcd2yIpcSR3CI73j
+
+7. Manuales Técnicos y Arquitectura
+
+📄 Manual de instalación (Máquina Virtual)
+https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6
+
+🧩 Diagrama de Despliegue Estándar UML (Móvil y Web)
+https://drive.google.com/file/d/1NcOHy7BJIhBXJL0VmUYYhUqBeW4WXB2c/view
+
+📄 Documento de Arquitectura (DAS)
+https://docs.google.com/document/d/1LgAi3hT83i4laMGnsIY54zm6Gb2vlh1pzJbZerokwK8
+
+8. Capacitación y Formación
+
+📄 Plan de capacitación y formación
+https://docs.google.com/document/d/1wyxY-J2N9wPPUBrjI9NyPieoDVxDksIR
+
