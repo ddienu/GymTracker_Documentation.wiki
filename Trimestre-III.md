@@ -1,4 +1,4 @@
-# Documentacion III  Trimestre# 
+# Documentacion III  Trimestre
 
 Esta aplicación está diseñada para ayudar a los usuarios a registrar, monitorear y gestionar sus rutinas de entrenamiento y progreso físico.
 
@@ -55,7 +55,7 @@ Seguridad: SON Web Tokens (JWT) y bcrypt
 
 
 
-1.Base de Datos: MongoDB y Mongoose
+# 1.Base de Datos: MongoDB y Mongoose
 
 El proyecto utiliza MongoDB para el almacenamiento de datos flexible, aprovechando Mongoose (ODM para Node.js) para imponer estructura y validación.
 
@@ -64,6 +64,9 @@ El proyecto utiliza MongoDB para el almacenamiento de datos flexible, aprovechan
 Se utiliza la validación a nivel de Mongoose Schema para garantizar la integridad y consistencia de las colecciones, como en el caso de los entrenamientos.
 Ejemplo de Validación (Colección Workouts):
 Se valida que la duración del ejercicio sea un número positivo y que el tipo de ejercicio provenga de una lista controlada de valores (`enum`).
+
+<img width="637" height="413" alt="image" src="https://github.com/user-attachments/assets/15fa39d1-324c-489b-b004-f78d11f57ad7" />
+
 
 1.2. Operaciones CRUD y Aggregations
 Se evidencia el uso de la base de datos a través de las operaciones **CRUD** completas (`find`, `save`, `update`, `delete`) manejadas por los modelos de Mongoose.
