@@ -1,0 +1,1 @@
+[Diccionario de Datos]((https://docs.google.com/spreadsheets/d/1dobIzlbTDlZMYUbswBxL52VGhsc_Lp5H/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true))
