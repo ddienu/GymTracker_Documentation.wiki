@@ -140,7 +140,7 @@ Pull Requests (PRs): Para integrar funcionalidades a la rama principal.
 Releases/Tags: Marcando puntos estables del código para cada hito del proyecto.
 
 
-[Definicion de Endpoints](https://docs.google.com/spreadsheets/d/1Z1AUa3NKD6DTmodlCcZS_EPyTs_Ck3ka/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)Welcome to the GymTracker_Documentation wiki!
+# [Definicion de Endpoints](https://docs.google.com/spreadsheets/d/1Z1AUa3NKD6DTmodlCcZS_EPyTs_Ck3ka/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)Welcome to the GymTracker_Documentation wiki!
 
-[Diccionario de datos](https://docs.google.com/spreadsheets/d/1dobIzlbTDlZMYUbswBxL52VGhsc_Lp5H/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)
+# [Diccionario de datos](https://docs.google.com/spreadsheets/d/1dobIzlbTDlZMYUbswBxL52VGhsc_Lp5H/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)
 
