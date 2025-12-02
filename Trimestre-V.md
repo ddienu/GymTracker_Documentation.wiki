@@ -1,5 +1,5 @@
 Durante el quinto trimestre se desarrollaron y consolidaron las actividades clave relacionadas con la implantación del sistema GymTracker, abarcando desde la planificación técnica hasta la ejecución práctica del despliegue.
-En esta etapa se trabajó en la preparación del entorno, la evaluación de riesgos, la migración de datos y software, así como en la elaboración de planes de pruebas, manuales, diagramas de arquitectura y estrategias de capacitación para garantizar una implementación exitosa y sostenible.
+En esta etapa se trabajó en la preparación del entorno, la evaluación de riesgos, la migración de datos y software, así como en la elaboración de planes de pruebas, manuales, diagramas de arquitectura y estrategias de capacitación, garantizando una implementación exitosa y sostenible.
 
 1. Inventario y Condiciones Iniciales
 
@@ -52,4 +52,3 @@ https://docs.google.com/document/d/1LgAi3hT83i4laMGnsIY54zm6Gb2vlh1pzJbZerokwK8
 
 📄 Plan de capacitación y formación
 https://docs.google.com/document/d/1wyxY-J2N9wPPUBrjI9NyPieoDVxDksIR
-
