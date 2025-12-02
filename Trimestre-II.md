@@ -1,14 +1,20 @@
-## DOCUMENTACIÓN
+Durante el segundo trimestre del proyecto se abordaron los elementos fundamentales para la planificación económica y la definición estructural del sistema.
+En esta etapa se desarrollaron los documentos clave relacionados con el presupuesto, la gestión financiera, y se elaboraron los diagramas UML que permiten visualizar tanto la estructura interna del software (clases) como su forma de despliegue en la infraestructura correspondiente.
 
-[Documento de Presupuesto](https://docs.google.com/document/d/1eXb1KzVXAzg7fbb5Sy5LJPdBvxdDA-QJ/edit?usp=drive_link&ouid=111005625660488891121&rtpof=true&sd=true)
+📄 Documentación
 
-[Gestión Presupuestal](https://docs.google.com/spreadsheets/d/1vvGCKnWC3ci_4z53gfdmuu2inh4tD3sCNiHPRRtcYPw/edit?usp=drive_link)
+Documento de Presupuesto
+https://docs.google.com/document/d/1eXb1KzVXAzg7fbb5Sy5LJPdBvxdDA-QJ
 
-## DIAGRAMA DE CLASES
+Gestión Presupuestal
+https://docs.google.com/spreadsheets/d/1vvGCKnWC3ci_4z53gfdmuu2inh4tD3sCNiHPRRtcYPw
 
-[Diagrama de Clases Estándar UML](https://drive.google.com/file/d/1VL2W6PkByliKTjsG01H6mkWBNYHlXpfv/view?usp=drive_link)
+🧩 Diagrama de Clases
 
-## DIAGRAMA DE DESPLIEGUE
+Diagrama de Clases Estándar UML
+https://drive.google.com/file/d/1VL2W6PkByliKTjsG01H6mkWBNYHlXpfv/view
 
-[Diagrama de Despliegue Estándar UML](https://drive.google.com/file/d/1NcOHy7BJIhBXJL0VmUYYhUqBeW4WXB2c/view?usp=drive_link)
+🖥️ Diagrama de Despliegue
 
+Diagrama de Despliegue Estándar UML
+https://drive.google.com/file/d/1NcOHy7BJIhBXJL0VmUYYhUqBeW4WXB2c/view
