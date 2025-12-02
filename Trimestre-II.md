@@ -1,5 +1,4 @@
-Durante el segundo trimestre del proyecto se abordaron los elementos fundamentales para la planificación económica y la definición estructural del sistema.
-En esta etapa se desarrollaron los documentos clave relacionados con el presupuesto, la gestión financiera, y se elaboraron los diagramas UML que permiten visualizar tanto la estructura interna del software (clases) como su forma de despliegue en la infraestructura correspondiente.
+Durante el segundo trimestre del proyecto se abordaron los elementos fundamentales para la planificación económica y la definición estructural del sistema.Se desarrollaron los documentos clave relacionados con el presupuesto, la gestión financiera, y se elaboraron los diagramas UML que permiten visualizar tanto la estructura interna del software (clases) como su forma de despliegue en la infraestructura correspondiente.
 
 📄 Documentación
 
