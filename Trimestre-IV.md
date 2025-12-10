@@ -13,7 +13,7 @@ A continuación, se encuentran los documentos clave generados durante este perio
 
 Este documento contiene:
 
-- 📌 Evaluación de la calidad según ISO 25001  
+- 📌 Evaluación de la calidad según ISO 25010  
 - 🔍 Validación de características como confiabilidad, usabilidad y eficiencia  
 - ✔️ Control de criterios de aceptación para auditoría y aseguramiento de calidad  
 
