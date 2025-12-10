@@ -16,4 +16,4 @@ https://drive.google.com/file/d/1VL2W6PkByliKTjsG01H6mkWBNYHlXpfv/view
 🖥️ Diagrama de Despliegue
 
 Diagrama de Despliegue Estándar UML
-https://drive.google.com/file/d/1NcOHy7BJIhBXJL0VmUYYhUqBeW4WXB2c/view
+https://drive.google.com/file/d/1Sz7o2f4lWnh1qOpScEaS1Bxbi4yT4Elr/view?usp=sharing
