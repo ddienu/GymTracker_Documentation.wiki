@@ -46,7 +46,7 @@ https://docs.google.com/spreadsheets/d/17wxPCevDCwO4W8G9dcd2yIpcSR3CI73j
 https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6
 
 🧩 Diagrama de Despliegue Estándar UML (Móvil y Web)
-https://drive.google.com/file/d/1NcOHy7BJIhBXJL0VmUYYhUqBeW4WXB2c/view
+https://drive.google.com/file/d/1Sz7o2f4lWnh1qOpScEaS1Bxbi4yT4Elr/view?usp=sharing
 
 📄 Documento de Arquitectura (DAS)
 https://docs.google.com/document/d/1LgAi3hT83i4laMGnsIY54zm6Gb2vlh1pzJbZerokwK8
