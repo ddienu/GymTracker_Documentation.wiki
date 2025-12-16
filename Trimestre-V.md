@@ -33,7 +33,7 @@ En esta etapa se trabajó en la preparación del entorno, la evaluación de ries
 * [📄 Documento de Arquitectura (DAS)](https://docs.google.com/document/d/1LgAi3hT83i4laMGnsIY54zm6Gb2vlh1pzJbZerokwK8)
 * [📄 Manual de Usuario](https://docs.google.com/document/d/1jhaMLxx8Cl1Rsb0dg6ql4CPdJvgGrgKu/edit?usp=drive_link&rtpof=true&sd=true)
 * [📄 Manual de Administrador](https://docs.google.com/document/d/1i8_5PFHgT7ra4-fyc8eftjFm3do294e5/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)
-* [📄 Manual de Tecnico](https://drive.google.com/file/d/14MdfIE7SC38Inr3uUf5kRlODd8Ztgjh7/view?usp=drive_link)
+
 
 ## 8️⃣ Capacitación y Formación
 * [📄 Plan de capacitación y formación](https://docs.google.com/document/d/1wyxY-J2N9wPPUBrjI9NyPieoDVxDksIR)
