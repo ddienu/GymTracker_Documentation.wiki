@@ -31,6 +31,9 @@ En esta etapa se trabajó en la preparación del entorno, la evaluación de ries
 * [📄 Manual de instalación (Máquina Virtual)](https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6)
 * [🧩 Diagrama de Despliegue Estándar UML (Móvil y Web)](https://drive.google.com/file/d/1Sz7o2f4lWnh1qOpScEaS1Bxbi4yT4Elr/view?usp=sharing)
 * [📄 Documento de Arquitectura (DAS)](https://docs.google.com/document/d/1LgAi3hT83i4laMGnsIY54zm6Gb2vlh1pzJbZerokwK8)
+* [📄 Manual de Usuario](https://docs.google.com/document/d/1jhaMLxx8Cl1Rsb0dg6ql4CPdJvgGrgKu/edit?usp=drive_link&rtpof=true&sd=true)
+* [📄 Manual de Administrador](https://docs.google.com/document/d/1i8_5PFHgT7ra4-fyc8eftjFm3do294e5/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)
+* [📄 Manual de Instalación](https://docs.google.com/document/d/153OK7r2XaaFARgXO3wnmjZV4Cef-0F_6/edit?usp=drive_link&ouid=100173026412420958253&rtpof=true&sd=true)
 
 ## 8️⃣ Capacitación y Formación
 * [📄 Plan de capacitación y formación](https://docs.google.com/document/d/1wyxY-J2N9wPPUBrjI9NyPieoDVxDksIR)
